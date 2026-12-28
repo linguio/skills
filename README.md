@@ -9,6 +9,8 @@
 | Skill | 职责 |
 |---|---|
 | `coding-workflow` | 研发编排与恢复 |
+| `agy-cloud-bootstrap` | Antigravity 云端 Linux 环境一键初始化 |
+| `personal-harness` | 个人常用第三方全局 Skills 与插件清单（`superpowers`、`diagram-design`） |
 | `preflight-check` | 工具、认证、权限与联通检查 |
 | `project-discussion` | 需求、Bug 与方案讨论 |
 | `cross-review` | 交叉审核与独立验收 |
@@ -21,7 +23,7 @@
 
 [研发流程图](skills/coding-workflow/references/workflow.svg)
 
-各 Skill 可独立使用。Coding Workflow 按需组合；Superpowers 等现成能力由对应 Skill 引用，而非复制。项目专属规则留在各项目 AGENTS.md 和 docs。
+各 Skill 可独立使用。Coding Workflow 按需组合；第三方能力统一由 `personal-harness` 声明并按需引用，而非复制源码。项目专属规则及非敏感外部映射（Linear Project、Slack 频道）留在各项目 `AGENTS.md` 和 `docs/engineering/workflow.md`。
 
 ## Install
 
@@ -31,4 +33,10 @@
 npx skills add linguio/skills -g -y
 ```
 
-需要 Superpowers 的能力时，按实际宿主的支持方式安装和发现；工作流会检查使用到的依赖。安装与授权独立，不在 Skill 内自动写入凭证或更改宿主设置。
+云端新窗口一键初始化（同步本仓库、`personal-harness` 第三方 Skills、三端单源软链与 Worker CLI）：
+
+```bash
+git clone https://github.com/linguio/skills.git ~/github/skills && bash ~/github/skills/skills/agy-cloud-bootstrap/scripts/bootstrap.sh
+```
+
+需要 Superpowers 等第三方能力时，按实际宿主的支持方式安装和发现；工作流会检查使用到的依赖。安装与授权独立，不在 Skill 内自动写入凭证或更改宿主设置。
