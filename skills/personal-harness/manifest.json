@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "third_party_root": "~/github/third-party",
+  "entries": [
+    {
+      "name": "superpowers",
+      "kind": "host_plugin",
+      "plugin_id": "superpowers",
+      "repo": "https://github.com/obra/superpowers.git",
+      "subdir": "skills",
+      "multi_skill": true,
+      "install_by_default_in_cli": false,
+      "purpose": "Process discipline skills (brainstorming, writing-plans, TDD, debugging, verification). Connected natively in Antigravity via plugin; opt-in CLI sync with --with-superpowers-cli."
+    },
+    {
+      "name": "diagram-design",
+      "kind": "git_skill",
+      "repo": "https://github.com/cathrynlavery/diagram-design.git",
+      "subdir": "skills/diagram-design",
+      "multi_skill": false,
+      "install_by_default_in_cli": true,
+      "purpose": "Editorial architecture, swimlane, and flowchart diagrams with automated geometry verification."
+    }
+  ]
+}
