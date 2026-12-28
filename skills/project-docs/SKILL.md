@@ -25,7 +25,11 @@ description: "Use when recording or revising project documentation, design specs
 
 - 路线图按实际版本号命名（如 `0.1.0.md`）；Spec 与 Issue 一级平铺。主题用简短、可检索的小写英文连字符命名；历史文件不为改格式批量移动。
 - 产品设计素材放 `docs/product/assets/`，架构/流程图放根 `assets/`；静态图优先 SVG，保留原始设计源及必要预览。颜色、字体和尺寸遵循当前项目视觉规范。Mermaid 可用于 Markdown 流程图。
-- 新建 superpowers 设计和计划按 Spec/路线图归档，不另外生成平行目录；已有历史原路径保留并通过索引关联。
+- 现成 Skill 产出的设计和计划按本项目 Spec/路线图归档，不另外生成平行目录；保留历史原路径并通过索引关联。
+
+## 模板
+
+优先使用项目已有模板。没有时按需参考[文档简版模板](references/templates.md)；仅在确实需要正式文档时使用，省略无关章节，不为小改动另建 Spec 或 Issue 文件。
 
 ## 统一格式
 
@@ -36,7 +40,7 @@ description: "Use when recording or revising project documentation, design specs
 
 ## 维护闭环
 
-1. 根据任务类型定位已有文档，新需求写 Spec，Bug 写 Issue；范围及版本目标变更更新路线图。
+1. 根据任务类型定位已有文档；需要持久记录的需求或 Bug 分别更新或新写 Spec / Issue；范围及版本目标变更更新路线图。若已有 Linear 工单，关联实际文档和工单 ID，不重复维护全文。
 2. 仅修改相关文档，保留已定稿设计、历史版本、素材、评审与问题记录；过时内容标明已取代，不擅自删除。
 3. 需求/修复落地后以代码和实测为准更新产品/架构活文档、对应 Spec/Issue 状态与文档索引；变更文件名时修复相关链接和引用。
 4. 检查标题、命名、状态、链接、目录和差异，报告真实结果。用户只要求文档时不改业务代码。
