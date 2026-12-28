@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 920" role="img" aria-labelledby="flow-title flow-desc"><title id="flow-title">Coding Workflow · 多 Agent 研发流程</title><desc id="flow-desc">输入、可选交叉审核、工单、总控调度、Worker、独立验收、交付及 Slack、GitHub。</desc><defs>
+<marker id="arrow" markerWidth="8" markerHeight="6" refX="7.5" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#53617a"/></marker>
+<marker id="accent" markerWidth="8" markerHeight="6" refX="7.5" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#bf4520"/></marker>
+<marker id="link" markerWidth="8" markerHeight="6" refX="7.5" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#2e5aa8"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="920" rx="0" fill="#f5f5f5" stroke="#f5f5f5" stroke-width="0"/>
+<line x1="40" y1="32" x2="1880" y2="32" stroke="#dadde3" stroke-width="1.2"/>
+<text x="54" y="97" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="start">DISCUSS / PLAN</text>
+<text x="54" y="123" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="650" fill="#2d3142" text-anchor="start">讨论与工单层</text>
+<text x="54" y="147" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">确认任务</text>
+<line x1="40" y1="265" x2="1880" y2="265" stroke="#dadde3" stroke-width="1.2"/>
+<text x="54" y="330" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#bf4520" text-anchor="start">CONTROL</text>
+<text x="54" y="356" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="650" fill="#2d3142" text-anchor="start">总控面</text>
+<text x="54" y="380" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">不写业务代码</text>
+<line x1="40" y1="470" x2="1880" y2="470" stroke="#dadde3" stroke-width="1.2"/>
+<text x="54" y="535" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="start">WORKER CLI</text>
+<text x="54" y="561" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="650" fill="#2d3142" text-anchor="start">执行面</text>
+<text x="54" y="585" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">隔离工作区</text>
+<line x1="40" y1="718" x2="1880" y2="718" stroke="#dadde3" stroke-width="1.2"/>
+<text x="54" y="783" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="start">PANELS / REPO</text>
+<text x="54" y="809" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="650" fill="#2d3142" text-anchor="start">外部面板与代码仓</text>
+<text x="54" y="833" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">一个事实来源</text>
+<line x1="40" y1="858" x2="1880" y2="858" stroke="#dadde3" stroke-width="1.2"/><line x1="216" y1="32" x2="216" y2="858" stroke="#dadde3" stroke-width="1.5"/>
+<path d="M515 99 H865" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="688" y="85" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#53617a" text-anchor="middle">任务明确，直接进入</text>
+<path d="M515 159 H545" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M545 237 H375 V180" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M910 300 V180" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#link)"/>
+<text x="900" y="281" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="end">建单 / 关联</text>
+<path d="M1110 180 V300" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#link)"/>
+<text x="1120" y="254" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="start">拉取工单</text>
+<path d="M1185 356 H1265 V537" fill="none" stroke="#bf4520" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#accent)"/>
+<text x="1230" y="342" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#bf4520" text-anchor="middle">派活</text>
+<path d="M1110 594 H1050 V412" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="1038" y="510" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#53617a" text-anchor="end">实时事件</text>
+<path d="M1415 594 H1438 V412" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1424" y="520" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#53617a" text-anchor="end">回报结果</text>
+<path d="M1502 412 V685 H1265 V649" fill="none" stroke="#bf4520" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#accent)"/>
+<text x="1385" y="706" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#bf4520" text-anchor="middle">打回修复</text>
+<path d="M1590 356 H1635" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1612" y="342" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#53617a" text-anchor="middle">通过</text>
+<path d="M1760 412 V736" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#link)"/>
+<text x="1773" y="588" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="start">PR / CI / 合并</text>
+<path d="M1760 300 V99 H1185" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#link)"/>
+<text x="1460" y="85" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="middle">按验收要求 Done</text>
+<path d="M925 412 V736" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#link)"/>
+<text x="913" y="581" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="end">派活 / 进展</text>
+<path d="M1550 412 V736" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#link)"/>
+<text x="1561" y="673" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="start">审查 / 返工</text>
+<path d="M1680 412 V692 H1605 V736" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#link)"/>
+<text x="1667" y="580" font-family="Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#2e5aa8" text-anchor="end">交付 / 闭环</text>
+<g class="node" data-name="确认 / 讨论">
+<rect x="240" y="68" width="275" height="112" rx="9" fill="#eceef1" stroke="#53617a" stroke-width="1.4"/>
+<text x="256" y="90" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#53617a" text-anchor="start">INPUT</text>
+<text x="499" y="90" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="end">project-discussion</text>
+<line x1="256" y1="104" x2="499" y2="104" stroke="#53617a" stroke-opacity=".15"/>
+<text x="377.5" y="134" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">确认 / 讨论</text>
+<text x="377.5" y="159" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">需求 · Bug · 已有 Issue</text>
+</g>
+<g class="node" data-name="按需交叉审核">
+<rect x="545" y="142" width="280" height="112" rx="9" fill="#ffffff" stroke="#53617a" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="561" y="164" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#53617a" text-anchor="start">REVIEW</text>
+<text x="809" y="164" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="end">cross-review</text>
+<line x1="561" y1="178" x2="809" y2="178" stroke="#53617a" stroke-opacity=".15"/>
+<text x="685.0" y="208" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">按需交叉审核</text>
+<text x="685.0" y="233" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">独立复核 · 多轮往返</text>
+</g>
+<g class="node" data-name="Linear 工单与规划">
+<rect x="865" y="68" width="320" height="112" rx="9" fill="#eceef1" stroke="#53617a" stroke-width="1.4"/>
+<text x="881" y="90" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#53617a" text-anchor="start">BOARD</text>
+<text x="1169" y="90" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="end">linear-issue</text>
+<line x1="881" y1="104" x2="1169" y2="104" stroke="#53617a" stroke-opacity=".15"/>
+<text x="1025.0" y="134" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">Linear 工单与规划</text>
+<text x="1025.0" y="159" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">创建 / 关联 · Spec / Plan</text>
+</g>
+<g class="node" data-name="总控拆单与派活">
+<rect x="865" y="300" width="320" height="112" rx="9" fill="#f7eae5" stroke="#bf4520" stroke-width="1.4"/>
+<text x="881" y="322" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#bf4520" text-anchor="start">LEAD</text>
+<text x="1169" y="322" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#bf4520" text-anchor="end">agent-dispatch</text>
+<line x1="881" y1="336" x2="1169" y2="336" stroke="#bf4520" stroke-opacity=".15"/>
+<text x="1025.0" y="366" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">总控拆单与派活</text>
+<text x="1025.0" y="391" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">任务分配 · 依赖与隔离</text>
+</g>
+<g class="node" data-name="独立审查验收">
+<rect x="1310" y="300" width="280" height="112" rx="9" fill="#ffffff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="1326" y="322" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#53617a" text-anchor="start">REVIEW</text>
+<text x="1574" y="322" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="end">cross-review</text>
+<line x1="1326" y1="336" x2="1574" y2="336" stroke="#2d3142" stroke-opacity=".15"/>
+<text x="1450.0" y="366" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">独立审查验收</text>
+<text x="1450.0" y="391" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">差异 · 验收条件 · 测试</text>
+</g>
+<g class="node" data-name="总控交付闭环">
+<rect x="1635" y="300" width="245" height="112" rx="9" fill="#f7eae5" stroke="#bf4520" stroke-width="1.4"/>
+<text x="1651" y="322" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#bf4520" text-anchor="start">SHIP</text>
+<text x="1864" y="322" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#bf4520" text-anchor="end">project-docs</text>
+<line x1="1651" y1="336" x2="1864" y2="336" stroke="#bf4520" stroke-opacity=".15"/>
+<text x="1757.5" y="366" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">总控交付闭环</text>
+<text x="1757.5" y="391" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">文档同步 · 工单状态</text>
+</g>
+<g class="node" data-name="Worker CLI">
+<rect x="1110" y="537" width="305" height="112" rx="9" fill="#ffffff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="1126" y="559" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#53617a" text-anchor="start">WORKER</text>
+<text x="1399" y="559" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="end">worker-code</text>
+<line x1="1126" y1="573" x2="1399" y2="573" stroke="#2d3142" stroke-opacity=".15"/>
+<text x="1262.5" y="603" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">Worker CLI</text>
+<text x="1262.5" y="628" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">编码 · 调试 · 测试 · 修复</text>
+</g>
+<g class="node" data-name="Slack 关键节点播报">
+<rect x="865" y="736" width="760" height="112" rx="9" fill="#edf0f4" stroke="#7c8ba2" stroke-width="1.4"/>
+<text x="881" y="758" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#2e5aa8" text-anchor="start">MIRROR</text>
+<text x="1609" y="758" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#2e5aa8" text-anchor="end">slack-thread</text>
+<line x1="881" y1="772" x2="1609" y2="772" stroke="#7c8ba2" stroke-opacity=".15"/>
+<text x="1245.0" y="802" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">Slack 关键节点播报</text>
+<text x="1245.0" y="827" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">总控唯一播报 · 1 Issue = 1 Thread · 角色及关键状态</text>
+</g>
+<g class="node" data-name="GitHub 代码仓">
+<rect x="1635" y="736" width="245" height="112" rx="9" fill="#eceef1" stroke="#53617a" stroke-width="1.4"/>
+<text x="1651" y="758" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="11" font-weight="600" fill="#53617a" text-anchor="start">REPO</text>
+<text x="1864" y="758" font-family="DejaVu Sans Mono, Noto Sans CJK SC, monospace" font-size="12" font-weight="500" fill="#53617a" text-anchor="end">git-commit</text>
+<line x1="1651" y1="772" x2="1864" y2="772" stroke="#53617a" stroke-opacity=".15"/>
+<text x="1757.5" y="802" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#2d3142" text-anchor="middle">GitHub 代码仓</text>
+<text x="1757.5" y="827" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="middle">版本 · PR · CI · 合并</text>
+</g>
+<path d="M240 887 H285" fill="none" stroke="#53617a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="296" y="892" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">流程 / 回报</text>
+<path d="M660 887 H705" fill="none" stroke="#bf4520" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#accent)"/>
+<text x="716" y="892" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">派活 / 返工</text>
+<path d="M1080 887 H1125" fill="none" stroke="#2e5aa8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#link)"/>
+<text x="1136" y="892" font-family="Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" fill="#53617a" text-anchor="start">外部同步 / 状态</text>
+</svg>
