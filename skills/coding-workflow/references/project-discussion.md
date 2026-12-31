@@ -1,8 +1,3 @@
----
-name: project-discussion
-description: "Use when a software requirement, bug, product design or technical decision needs clarification before development or documentation."
----
-
 # Project Discussion
 
 先读现有 Issue、Spec、项目规则和相关实现，减少重复提问。讨论阶段按需调用 Superpowers 的 brainstorming；可用时复用，不可用时继续正常讨论。

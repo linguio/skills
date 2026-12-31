@@ -1,8 +1,3 @@
----
-name: preflight-check
-description: "Use before starting or resuming a development workflow, or entering a node that depends on tools, skills, authentication, permissions or connected services."
----
-
 # Preflight Check
 
 只检查当前任务实际依赖的能力，已有可用结果直接复用。

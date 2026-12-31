@@ -1,8 +1,3 @@
----
-name: project-docs
-description: "Use when recording or revising project documentation, design specs, roadmaps, architecture, issues, diagrams, or acceptance results."
----
-
 # Project Docs
 
 先读仓库根 `AGENTS.md` 及相关项目文档。以下是跨项目统一的文档规范；产品风格、技术栈、构建/验收命令和发布策略只写在项目自己的 docs。已有特殊目录须兼容历史，不另建重复体系。
@@ -29,7 +24,7 @@ description: "Use when recording or revising project documentation, design specs
 
 ## 模板
 
-优先使用项目已有模板。没有时按需参考[文档简版模板](references/templates.md)；仅在确实需要正式文档时使用，省略无关章节，不为小改动另建 Spec 或 Issue 文件。
+优先使用项目已有模板。没有时按需参考[文档简版模板](doc-templates.md)；仅在确实需要正式文档时使用，省略无关章节，不为小改动另建 Spec 或 Issue 文件。
 
 ## 统一格式
 

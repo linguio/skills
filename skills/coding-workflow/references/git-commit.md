@@ -1,8 +1,3 @@
----
-name: git-commit
-description: "Use when reviewing a Git changeset, preparing a commit message, committing, pushing, merging or managing a Git tag."
----
-
 # Git Commit
 
 - 提交说明使用简洁中文，遵循仓库规范；未约定时用 Conventional Commits，如 `fix: 修复窗口识别偏移`。

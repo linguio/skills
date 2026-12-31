@@ -1,8 +1,3 @@
----
-name: cross-review
-description: "Use for independent cross-model review of a requirement, plan or issue, or independent acceptance of an implementation before delivery."
----
-
 # Cross Review
 
 独立审核者负责判断，不代替作者修改。交叉审核使用不同模型；总控选择实际可用的独立会话或 Agent，记录真实身份。

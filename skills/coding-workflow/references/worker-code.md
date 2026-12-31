@@ -1,8 +1,3 @@
----
-name: worker-code
-description: "Use when a worker agent is assigned scoped implementation, debugging, bug fixing or tests within a development workflow."
----
-
 # Worker Code
 
 读取交接任务、项目 AGENTS.md 和相关代码，在指定工作区与范围内实现。按任务选择适合的方案，不额外重构或扩大业务范围。

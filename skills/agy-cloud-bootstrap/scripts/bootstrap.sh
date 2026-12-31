@@ -53,6 +53,20 @@ sync_repo() {
   fi
 }
 
+prune_stale_links() {
+  local dir
+  for dir in "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.claude/skills"; do
+    [ -d "$dir" ] || continue
+    for entry in "$dir"/*; do
+      [ -L "$entry" ] || continue
+      if [ ! -e "$entry" ]; then
+        echo "  [prune] removing stale link: $entry"
+        rm -f "$entry"
+      fi
+    done
+  done
+}
+
 echo "=== 1. Directories ==="
 mkdir -p "$GITHUB_ROOT" "$THIRD_PARTY_ROOT" "$WORKTREES_DIR" \
   "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.claude/skills"
@@ -65,6 +79,7 @@ for d in "$SKILLS_DIR/skills"/*/; do
   name="$(basename "$d")"
   link_skill "${d%/}" "$name"
 done
+prune_stale_links
 
 echo "=== 3. Sync personal-harness third-party skills ==="
 MANIFEST="$SKILLS_DIR/skills/personal-harness/manifest.json"

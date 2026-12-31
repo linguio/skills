@@ -1,8 +1,3 @@
----
-name: slack-thread
-description: "Use when a coordinator reports the real-time status and lifecycle of a development issue to its Slack thread."
----
-
 # Slack Thread
 
 一个 Issue 一个 Thread，仅总控播报。目标频道 ID 优先从当前项目 `docs/engineering/workflow.md` 读取（环境变量可覆盖）；全 Workspace 共用同一个 Bot，按频道隔离多项目，绝不参与派活。消息用简短中文：实际执行者 / 当前阶段 / 关键进展或结果（具备 `chat:write.customize` 时可按实际执行角色显示名称与图标）。

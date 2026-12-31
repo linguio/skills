@@ -1,8 +1,3 @@
----
-name: linear-issue
-description: "Use when reading, creating, splitting, associating or updating Linear issues and their development status."
----
-
 # Linear Issue
 
 总控通过已授权的 Linear 连接管理任务。目标 Team / Project 及约定凭证变量名优先从当前项目 `docs/engineering/workflow.md` 读取（环境变量可覆盖），避免多项目并行串单。优先复用已有 Issue，按需拆分并关联父子任务。

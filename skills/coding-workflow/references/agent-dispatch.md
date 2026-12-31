@@ -1,8 +1,3 @@
----
-name: agent-dispatch
-description: "Use when an authorized coordinator needs to split development work, dispatch an available worker or reviewer CLI, track its execution or resume a delegated task."
----
-
 # Agent Dispatch
 
 按任务选择可用 Worker / Reviewer（如 `codex`、`claude`、`grok` 或独立子 Agent）、模型与真实支持的 CLI 模式，使用 preflight-check 检查必要能力；不绑定厂商或擅自更换指定模型。业务代码改动统一经独立 Worker 会话执行，Worker 只与总控通信，不直接写 Linear、Slack 或全局状态文档。

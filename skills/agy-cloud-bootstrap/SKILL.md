@@ -19,9 +19,9 @@ description: "Use when initializing or rebuilding an Antigravity cloud Linux VM 
    - **GitHub 未连接或私有仓 403**：引导连接 GitHub 插件，并将目标私有仓库挂载到当前 Antigravity Project。
    - **Linear 凭证缺失**：通过 **`raw_secret`** 安全卡片保存 `LINEAR_API_KEY_AGY`（Linear 禁止 `Bearer` 前缀，不能用 `http_secret`）。
    - **Slack 凭证缺失**：通过 **`http_secret`**（`allowed-hosts="slack.com"`）安全卡片保存 `SLACK_BOT_TOKEN`。
-3. 衔接 `preflight-check`，读取当前项目 `docs/engineering/workflow.md` 核验目标 Linear Project、Slack 频道与分支基线。
+3. 衔接 `coding-workflow`（读取 `references/preflight-check.md`），核验当前项目 `docs/engineering/workflow.md` 中的目标 Linear Project、Slack 频道与分支基线。
 
 ## 约束
 
 - 严禁在脚本、Skill 或仓库中写入或打印任何 Token / API Key 明文。
-- 所有 Skills 保持唯一源目录（`~/github/skills` 与 `~/github/third-party/`），通过软链共享给 `~/.agents/skills/`、`~/.codex/skills/`、`~/.claude/skills/`，避免重复副本。
+- 所有 Skills 保持唯一源目录（`~/github/skills` 与 `~/github/third-party/`），通过软链共享给 `~/.agents/skills/`、`~/.codex/skills/`、`~/.claude/skills/`，脚本会自动清理悬空或已移除的旧软链，避免重复副本。

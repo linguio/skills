@@ -5,7 +5,7 @@ description: "Use when checking, installing, updating or managing the user's cur
 
 # Personal Harness
 
-集中声明个人跨项目复用的**第三方全局 Skills 与插件清单**，作为云端初始化（`agy-cloud-bootstrap`）和环境自检（`preflight-check`）的唯一来源，不在仓库内拷贝第三方源码。
+集中声明个人跨项目复用的**第三方全局 Skills 与插件清单**，作为云端初始化（`agy-cloud-bootstrap`）和环境自检（`coding-workflow` → `references/preflight-check.md`）的唯一来源，不在仓库内拷贝第三方源码。
 
 ## 当前清单（见 `manifest.json`）
 
